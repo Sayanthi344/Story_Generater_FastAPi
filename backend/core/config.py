@@ -9,7 +9,7 @@ class Settings(BaseSettings):
     API_PREFIX: str = "/api"
     DEBUG: bool = False
     ALLOW_ORIGINS: List[str] = []
-    OPENAPI_API_KEY: str
+    OPENAI_API_KEY: str
 
     @field_validator("ALLOW_ORIGINS", mode="before")
     @classmethod

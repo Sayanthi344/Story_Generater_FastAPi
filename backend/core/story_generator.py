@@ -20,7 +20,7 @@ class StoryGenerator:
 
     @classmethod
     def _get_llm(cls) -> ChatOpenAI:
-        return ChatOpenAI(model="gpt-4-turbo")
+        return ChatOpenAI(model="gpt-3.5-turbo")
 
     # ──────────────────────────────────────────
     # Public: generate and persist a full story
